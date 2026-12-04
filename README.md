@@ -1,5 +1,18 @@
-## Next.js App Router Course - Final
+# Next.js Dashboard App
 
-This is the final template for the Next.js App Router Course. It contains the final code for the dashboard application.
+A full-stack finance dashboard built with Next.js (App Router), based on the official Next.js Learn course.
 
-For more information, see the [course curriculum](https://nextjs.org/learn) on the Next.js Website.
+## Features
+- Routing and layouts
+- Data fetching
+- Authentication
+- Forms and invoices management
+- PostgreSQL database
+
+## Tech Stack
+Next.js, React, TypeScript, Tailwind CSS
+
+## Run locally
+npm install -g pnpm
+pnpm install
+pnpm dev
